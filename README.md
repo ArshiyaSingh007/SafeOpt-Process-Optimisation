@@ -1,4 +1,4 @@
-####SafeOpt Parameter Optimisation
+##SafeOpt Parameter Optimisation
 
 ### Problem Statement:
 In sterile vial filling, air bubbles may arise due to multiple reasons. Air bubbles take different
