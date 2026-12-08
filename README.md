@@ -1,11 +1,4 @@
-# me3302-course-project
-Group 12 code base ME3302
-
-Group Members:
-- Arshiya Singh ME23B159
-- HEemanishini Desai ME23B169
-- Kanishka Pareta ME23B172
-- Aditi Vaidya ME23B248
+SafeOpt Parameter Optimisation
 
 ### Problem Statement:
 In sterile vial filling, air bubbles may arise due to multiple reasons. Air bubbles take different
